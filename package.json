@@ -12,6 +12,9 @@
     "type": "git",
     "url": "https://github.com/davcd/jsonresume-theme-actual"
   },
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "create-html": "resume export public/resume.html --format html --theme .",
     "create-pdf": "resume export public/resume.pdf --format pdf --theme .",
