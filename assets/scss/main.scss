@@ -5,20 +5,24 @@
   .highlights {
     width: auto;
     display: block;
-    padding: 0 $space-1;
+    padding: 0 0 0 $space-1;
     margin-bottom: 0;
     columns: 2;
-    column-width: ($content-width * math.div($content-main-percentage, 100%) - 3 * $space-1 - $space-4) * 0.5;
-    column-gap: $space-1;
+    // column-width: ($content-width * math.div($content-main-percentage, 100%) - 3 * $space-1 - $space-4) * 0.5;
+    column-gap: $space-2;
+
 
     li {
       font-size: $font-size-xsmall;
-      list-style: none;
+      list-style: '• ';
+      margin-bottom: $space-1;
+      break-inside: avoid-column;
+      // list-style: none;
 
-      &:before {
-        content: "· ";
-        vertical-align: middle;
-      }
+      // &:before {
+      //   content: "· ";
+      //   vertical-align: middle;
+      // }
     }
   }
 
@@ -27,13 +31,13 @@
 
     .title {
       font-size: $font-size-large;
-      font-weight: bold;
+      font-weight: 400;
       display: block;
     }
 
     .subtitle {
       font-size: $font-size-medium;
-      font-weight: lighter;
+      font-weight: 200;
       display: block;
     }
   }
@@ -42,10 +46,16 @@
     text-align: right;
     display: table-cell;
 
+    .location,
     .date {
       font-size: $font-size-small;
-      font-weight: lighter;
+      font-weight: 200;
       white-space: nowrap;
     }
+  }
+
+  .table + .table .right {
+    vertical-align: top;
+    padding-top: 4px;
   }
 }

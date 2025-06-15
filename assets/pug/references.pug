@@ -1,8 +1,11 @@
 if helper.validArray(resume.references)
   div(class='references margin-container-4')
-    p(class='section-title no-alone-2') References
+    span(class='section-title no-alone-2') References
     div(class='container')
       each reference in resume.references
         div(class='article margin-container-2 no-break')
-          span(class='name')=reference.name
-          q(class='margin-text-2')=reference.reference
+          if reference.url
+            a(href=reference.url rel='noopener noreferrer' class='name')=reference.name
+          else
+            span(class='name')=reference.name
+          p(class='margin-text-1')=reference.reference

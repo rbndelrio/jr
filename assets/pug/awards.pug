@@ -4,7 +4,8 @@ if helper.validArray(resume.awards)
     div(class='container')
       each award in resume.awards
         div(class='article margin-container-2 no-break')
-          div(class='header')
-            span(class='title')=award.title
+          div(class='header markdown')
             span(class='awarder margin-text-2')=award.awarder
-          div(class='summary markdown margin-text-3')!=helper.mdToHtml(award.summary)
+            span(class='title')=award.title
+            span(class='date margin-text-2')=helper.calcDate(award.date)
+          div(class='summary markdown margin-text-4')!=helper.mdToHtml(award.summary)

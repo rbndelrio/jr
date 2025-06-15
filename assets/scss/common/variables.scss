@@ -1,25 +1,27 @@
 @use "sass:math";
 
-$content-width: 1000px;
-$content-main-percentage: 70%;
+$content-width: 8in;
+$content-main-percentage: 75%;
 $content-side-percentage: 100% - $content-main-percentage;
 
-$space-1: 10px;
-$space-2: 20px;
-$space-3: 30px;
-$space-4: 50px;
+$space-1: 13px;
+$space-2: 28px;
+$space-2_5: 32px;
+$space-3: 36px;
+$space-4: 48px;
 
-$line-height-1: 1.25em;
-$line-height-2: 1.35em;
-$line-height-3: 1.6em;
+$line-height-1: 1.45;
+$line-height-2: 1.6;
+$line-height-3: 2;
 
-$text-color: #222222;
+$text-color: #374151;
+$text-color-headings: #111827;
 
-$font-size-xlarge: 26px;
+$font-size-xlarge: 36px;
 $font-size-large: 18px;
 $font-size-medium: 16px;
 $font-size-small: 15px;
-$font-size-xsmall: 14px;
+$font-size-xsmall: 13px;
 
-$header-name-font-size: 80px;
-$header-line-font-size: 40px;
+$header-name-font-size: 76px;
+$header-line-font-size: 28px;

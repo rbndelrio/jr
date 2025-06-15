@@ -3,16 +3,34 @@
   .header {
 
     .title {
-      font-size: $font-size-small;
+      --wght: 500;
+      --opsz: 12;
+      font-size: $font-size-medium;
+      font-family: Fraunces, serif;
+      font-variation-settings: "opsz" var(--opsz),"wght" var(--wght),"SOFT" var(--SOFT),"WONK" var(--WONK);
+      margin: 4px 0;
+      line-height: 1 !important;
+      color: $text-color-headings;
+    }
+
+    .date {
+      font-size: $font-size-xsmall;
     }
 
     .awarder {
       font-size: $font-size-small;
-      font-weight: lighter;
+      font-weight: 200;
     }
   }
 
   .summary {
     font-size: $font-size-xsmall;
+
+    ul, li {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 0;
+      margin-bottom: 0.25em;
+    }
   }
 }

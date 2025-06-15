@@ -3,6 +3,14 @@
   &:empty {
     display: none
   }
+
+  .markdown & {
+    margin-top: $margin-top;
+
+    &:empty {
+      display: none
+    }
+  }
 }
 
 /* Workaround for 'break-before:avoid' */

@@ -1,4 +1,17 @@
+html, body {
+  font-size: 16px;
+  // background: rgb(241 245 249);
+
+  @media print {
+    background: transparent;
+  }
+}
+
 @page {
-  size: A4;
-  margin: 15mm 0 20mm 0;
+  size: letter portrait;
+  margin: 0.5in 0;
+}
+
+@page :first {
+  // margin-top: 10mm;
 }

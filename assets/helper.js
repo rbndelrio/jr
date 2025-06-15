@@ -2,7 +2,15 @@ const md = require('markdown-it')()
 const iso = require('iso-3166-1')
 const moment = require('moment')
 
-const mdToHtml = (string) => string ? md.render(string) : ''
+const emphasize = (string) => string
+  ? string
+    .replace(/\[\[\#/g, '<em class="highlight highlight-block">')
+    .replace(/\[\[/g, '<em class="highlight">')
+    .replace(/\]\]/g, '</em>')
+  : ''
+const mdToHtml = (string) => string
+  ? emphasize(md.render(string))
+  : ''
 
 const calcLocation = (location) => {
   const array = []
@@ -80,6 +88,7 @@ const beautifyLink = (string) => {
 const validArray = (array) => array !== undefined && array.length > 0
 
 module.exports = {
+  emphasize,
   mdToHtml,
   calcLocation,
   calcDate,

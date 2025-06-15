@@ -1,13 +1,54 @@
 @use "sass:color";
 
+:root {
+  --opsz: 72;
+  --wght: 400;
+  --SOFT: 15;
+  --WONK: 1;
+  --tw-prose-body: #{$text-color};
+  --tw-prose-headings: #{$text-color-headings};
+  --tw-prose-lead: #4b5563;
+  --tw-prose-links: #{$text-color-headings};
+  --tw-prose-bold: #{$text-color-headings};
+  --tw-prose-counters: #6b7280;
+  --tw-prose-bullets: #d1d5db;
+  --tw-prose-hr: #e5e7eb;
+  --tw-prose-quotes: #{$text-color-headings};
+  --tw-prose-quote-borders: #F59E0B44;
+  --tw-prose-captions: #6b7280;
+  --tw-prose-code: #{$text-color-headings};
+  --tw-prose-pre-code: #e5e7eb;
+  --tw-prose-pre-bg: #1f2937;
+  --tw-prose-th-borders: #d1d5db;
+  --tw-prose-td-borders: #e5e7eb;
+  --tw-prose-invert-body: #d1d5db;
+  --tw-prose-invert-headings: #fff;
+  --tw-prose-invert-lead: #9ca3af;
+  --tw-prose-invert-links: #fff;
+  --tw-prose-invert-bold: #fff;
+  --tw-prose-invert-counters: #9ca3af;
+  --tw-prose-invert-bullets: #4b5563;
+  --tw-prose-invert-hr: #{$text-color};
+  --tw-prose-invert-quotes: #f3f4f6;
+  --tw-prose-invert-quote-borders: #{$text-color};
+  --tw-prose-invert-captions: #9ca3af;
+  --tw-prose-invert-code: #fff;
+  --tw-prose-invert-pre-code: #d1d5db;
+  --tw-prose-invert-pre-bg: rgb(0 0 0 / 50%);
+  --tw-prose-invert-th-borders: #4b5563;
+  --tw-prose-invert-td-borders: #{$text-color};
+}
+
+
+
 a {
   color: $text-color;
   font-weight: inherit;
   text-decoration: none;
 
   &[href] {
-    text-decoration: underline;
-    text-decoration-color: color.adjust($text-color, $lightness: 40%);
+    // text-decoration: underline;
+    // text-decoration-color: color.adjust($text-color, $lightness: 40%);
   }
 }
 
@@ -26,10 +67,13 @@ li {
 .content {
   width: $content-width;
   height: auto;
-  padding: 0 50px;
+  padding: 10px 50px;
   margin: 0 auto;
-  font-family: Helvetica, Arial, sans-serif;
+  font-family: Inter, Inter var,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,"Apple Color Emoji","Segoe UI Emoji",Segoe UI Symbol,"Noto Color Emoji";;
   color: $text-color;
+  @media print {
+    padding: 10px 50px;
+  }
 }
 
 .table {
@@ -39,19 +83,49 @@ li {
   .main {
     display: table-cell;
     width: $content-main-percentage;
-    padding-right: $space-4;
+    padding-right: $space-2;
   }
 
   .side {
     display: table-cell;
     width: $content-side-percentage;
-    padding-left: $space-4;
+    padding-left: 0;
     text-align: right;
+
+    .markdown ul {
+      padding-left: 0;
+      > li {
+        padding-left: 0;
+      }
+    }
+  }
+
+  &.resume-content {
+    .side {
+      // border-left: 1px solid #e5e7eb;
+    }
+  }
+
+  &.resume-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+
+    > .margin-container-4 {
+      margin-top: 0;
+    }
   }
 }
 
+
 .summary {
-  font-size: $font-size-small;
+
+  &,
+  &.markdown {
+    font-size: $font-size-xsmall;
+  }
+
+  margin-top: 1rem;
 
   &:empty {
     display: none
@@ -59,7 +133,42 @@ li {
 }
 
 .section-title {
+  --opsz: 40;
+  --wght: 400;
+  --SOFT: 15;
+  --WONK: 1;
+
   font-size: $font-size-xlarge;
+  font-family: Fraunces, serif;
+  font-variation-settings: "opsz" var(--opsz),"wght" var(--wght),"SOFT" var(--SOFT),"WONK" var(--WONK);
   font-weight: normal;
   margin: 0 0 $space-2 0;
+  color: $text-color-headings;
 }
+
+.page-break-before {
+  page-break-before: always;
+}
+
+.highlight {
+  outline: 2px solid #F59E0B44;
+  background: #fcd34d11;
+  box-decoration-break: clone;
+  border-radius: 4px;
+  outline-offset: 0;
+  padding: 1px 2px;
+
+  &-block {
+    display: inline-flex;
+    padding: 2px;
+    margin: 1px -1px;
+  }
+}
+
+em.highlight {
+  // display: inline;
+  font-style: inherit;
+
+}
+
+// .markdown blockquote

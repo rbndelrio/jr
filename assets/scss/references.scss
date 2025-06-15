@@ -3,12 +3,20 @@
 .references {
 
   .name {
-    font-size: $font-size-small;
+    // font-size: $font-size-small;
+    --wght: 500;
+    --opsz: 12;
+    font-size: $font-size-medium;
+    font-family: Fraunces, serif;
+    font-variation-settings: "opsz" var(--opsz),"wght" var(--wght),"SOFT" var(--SOFT),"WONK" var(--WONK);
+    margin: 4px 0;
+    line-height: 1 !important;
+    color: $text-color-headings;
   }
 
-  q {
+  q, p {
     font-size: math.div($font-size-small + $font-size-xsmall, 2);
-    font-weight: lighter;
-    font-style: italic;
+    font-weight: 200;
+    // font-style: italic;
   }
 }
