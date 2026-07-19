@@ -1,290 +1,363 @@
 {
-  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
-    "name": "Richard Hendrik",
-    "label": "Software Developer",
-    "email": "rhendriks@mail.com",
-    "phone": "(912) 555-4321",
-    "url": "https://www.richardh.example.com",
-    "summary": "Richard hails from [tulsa](https://en.wikipedia.org/wiki/Tulsa,_Oklahoma). Holds a bachelor's degree from the *University of Oklahoma* and a master's degree from *Stanford University*. (Go Sooners) Before starting **Pied Piper**, he worked for **Hooli** as a part time software developer. While his work focuses on *applied information theory*, mostly *optimizing lossless compression* schema of both the length-limited and adaptive variants, his non-work interests range widely, everything from *quantum computing* to *chaos theory*. He could tell you about it, but THAT would NOT be a *length-limited* conversation!",
+    "name": "Ruben Del Rio",
+    "label": "Senior Web Developer",
+    "picture": "https://i.imgur.com/afoPoNY.jpg",
+    "image": "https://i.imgur.com/afoPoNY.jpg",
+    "email": "me@rdelrio.com",
+    "phone": "(407) 536-9874",
+    "url": "https://rdelrio.com",
+    "website": "https://rdelrio.com",
+    "summary": "Ruben is a full-stack developer with an eye for polished design and a heart for nuanced software. He'll consistently deliver pure, clean, maintainable code with a smile.\nHe's built boutique web experiences for dozens of clients and maintained the web infrastructure for dozens more.\nWhile not working, he's cultivating passions for photography, data visualization, sim building games, and all things musical.",
     "location": {
-      "city": "San Francisco",
+      "address": "607 N Roxboro Street",
+      "postalCode": "27701",
+      "city": "Durham",
       "countryCode": "US",
-      "region": "California"
+      "region": "North Carolina"
     },
     "profiles": [
       {
-        "url": "https://gitplace.com/rhendricks"
+        "network": "GitHub",
+        "username": "rbndelrio",
+        "url": "https://github.com/rbndelrio"
       },
       {
-        "url": "https://linkedon.com/richardh"
+        "network": "LinkedIn",
+        "username": "rdelrio",
+        "url": "https://www.linkedin.com/in/rdelrio/"
       }
     ]
   },
   "work": [
     {
-      "name": "Facebook",
-      "location": "California, United States",
-      "position": "Principal Software Engineer",
-      "url": "https://www.facebook.com/",
-      "startDate": "2016-11-17",
-      "summary": "*Facebook* is an American social media conglomerate corporation based in *Menlo Park, California*. It was founded by **Mark Zuckerberg**, along with his fellow roommates and students at Harvard College, who were Eduardo Saverin, Andrew McCollum, Dustin Moskovitz and Chris Hughes, originally as TheFacebook.com—today's Facebook, a popular global social networking website.",
+      "name": "Fractal Weave",
+      "company": "Fractal Weave",
+      "location": "Durham, NC",
+      "description": "The freelance outfit for yours truly",
+      "position": "Owner",
+      "url": "https://fractalweave.com",
+      "website": "https://fractalweave.com",
+      "startDate": "2021-10",
+      "summary": "Fractal Weave emerged from the grand culmination of my agency experience. It aims to preserve the best agency processes while deriving elegant solutions from other industries where the agency promise falls short.\nThis means software architectures that minimize vendor lock-in, a more nuanced approach to estimates & billing, and mechanisms that encourage creative ideas.",
       "highlights": [
-        "Vitae purus faucibus ornare suspendisse",
-        "Ut enim blandit volutpat maecenas",
-        "Volutpat blandit aliquam",
-        "Ultrices gravida dictum fusce ut placerat",
-        "Elit duis tristique sollicitudin nibh",
-        "Habitant morbi tristique senectus et netus",
-        "Luctus accumsan tortor posuere ac ut consequat"
+        "Developed marketing site for medical SaaS company (see Projects > Medchat)",
+        "Co-developed frontend for a multi-state pet-sitting franchise",
+        "Created the website for a property holdings company in the hospitality industry",
+        "Established a dedicated container-oriented hosting environment for lightweight websites",
+        "Currently building and open sourcing a toolchain for automating responsive email templates"
       ]
     },
     {
-      "name": "Amazon",
-      "location": "Washington, United States",
-      "position": "Senior Software Engineer",
-      "url": "https://www.amazon.com/",
-      "startDate": "2013-07-23",
-      "endDate": "2016-11-16",
-      "summary": "*Amazon.com* is an American multinational technology company based in *Seattle, Washington*, which focuses on e-commerce, cloud computing, digital streaming, and artificial intelligence. The company has been referred to as *one of the most influential economic and cultural forces in the world*, as well as the world's most valuable brand.",
+      "name": "The Beaux Arts Digital",
+      "company": "The Beaux Arts Digital",
+      "location": "Remote | New York, NY",
+      "description": "Creative agency specializing in boutique web designs",
+      "position": "Freelance Web Developer",
+      "url": "https://thebeauxartsdigital.com",
+      "website": "https://thebeauxartsdigital.com",
+      "startDate": "2021-05",
+      "summary": "I've collaborated with The Beaux Arts since 2019 and became involved on a full-time basis in 2021.\nResponsibilities have included website development, features & long-term support for existing sites, and advanced email template development.\nClients I've produced work for include interior design & architecture firms, furniture companies, a real estate broker, and a financial institution.",
       "highlights": [
-        "Massa id neque aliquam vestibulum morbi",
-        "Consectetur adipiscing elit",
-        "Sed do eiusmod tempor incididunt ut labore",
-        "Mattis vulputate enim nulla aliquet porttitor",
-        "incididunt ut labore et dolore magna aliqua",
-        "Lacus luctus accumsan tortor"
+        "Built a WordPress site with a Laravel-like structure using Blade templates, Tailwind CSS, and Alpine.js",
+        "Implemented [[Nuxt.js-based serverless frontend]] for a headless WordPress backend",
+        "Maintained direct contact with clients for consultation and technical support",
+        "Created an in-house email builder framework to streamline marketing campaigns",
+        "Built custom API integrations for Constant Contact and MailChimp",
+        "Created a custom iFrame communication library for pulling dynamic data from a closed platform in a ToS-compliant way",
+        "Built and delivered complete static landing pages and event emails with same-day notice."
       ]
     },
     {
-      "name": "Netflix",
-      "location": "California, United States",
-      "position": "Junior Software Engineer",
-      "url": "https://www.netflix.com/",
-      "startDate": "2010-02-14",
-      "endDate": "2013-07-22",
-      "summary": "*Netflix* is an American over-the-top content platform and production company headquartered in *Los Gatos, California*. Netflix was founded in 1997 by **Reed Hastings** and **Marc Randolph** in *Scotts Valley, California*. The company's primary business is a subscription-based streaming service offering online streaming from a library of films and television series, including those produced in-house.",
+      "name": "Findsome & Winmore",
+      "company": "Findsome & Winmore",
+      "location": "Hybrid | Winter Park, FL",
+      "description": "Full-service creative agency serving Central Florida",
+      "position": "Lead Web Developer, System Administrator",
+      "url": "https://findsomewinmore.com",
+      "website": "https://findsomewinmore.com",
+      "startDate": "2017-11",
+      "endDate": "2021-05",
+      "summary": "At Findsome & Winmore, I managed and built the web presences of many clients, primarily WordPress-based sites on Linux VMs. After 2 years, I took over as the lead developer and became a critical consultation resource for multiple clients. My creative responsibilities included UI design and product photography.\nThe agency had a fluid work environment with great interplay between client services, project managers, leadership, and clients.",
       "highlights": [
-        "Posuere sollicitudin aliquam ultrices",
-        "Porttitor rhoncus dolor purus",
-        "Aliquam sem et tortor consequat",
-        "Pellentesque dignissim enim sit",
-        "Hendrerit dolor magna eget est"
+        "Admin of >120 websites across >30 Linux VMs and a Windows server",
+        "Built comprehensive estimates and wrote proposals that resulted in new business",
+        "Designed and developed branding and UX overhaul of the agency's website",
+        "Worked on a real estate search engine running on Rails, Angular.js, Postgres, and Heroku",
+        "Contributed to an industrial b2b e-commerce site with a Python/Django backend and Angular frontend",
+        "Performed batch DNS record management of >150 domains",
+        "Managed the agency's internal Google Workspace and Microsoft 365 accounts",
+        "Managed over 80 Google Analytics properties and implemented bot/spam filtering for many",
+        "Wrote multi-page monthly Data Studio web usage reports with custom data views and recommendations",
+        "Deployed marketing campaigns with Tag Manager and referral attribution scripts",
+        "Built a variety of internal tools like automated asset generators for non-designers and an office-wide Sonos chatbot",
+        "Developed specialty trade show kiosk touch interface, complete with a custom remote updating strategy"
       ]
     },
     {
-      "name": "Google",
-      "location": "California, United States",
-      "position": "Software Engineer Intern",
-      "url": "https://www.google.com/",
-      "startDate": "2009-09-13",
-      "endDate": "2010-02-13",
-      "summary": "*Google* is an American multinational technology company that specializes in Internet-related services and products, which include online advertising technologies, a search engine, cloud computing, software, and hardware. It is considered one of the Big Five technology companies in the U.S. information technology industry, alongside Amazon, Facebook, Apple, and Microsoft.",
+      "name": "Push. Inc",
+      "company": "Push. Inc",
+      "location": "Orlando, FL",
+      "description": "Nationally-recognized marketing agency",
+      "position": "Junior Web Developer",
+      "url": "https://pushhere.com",
+      "website": "https://pushhere.com",
+      "startDate": "2015-03",
+      "endDate": "2017-11",
+      "summary": "As my first true web development job, Push was a massive opportunity that shaped my relationship with agencies. My responsibilities expanded far beyond my original job title as a frontend developer as I gained experience with Linux hosting environments, basic DevOps concepts, photography, and video editing. The agency's culture was rich and fast-paced, filling every week with fun surprises and new adventures.",
       "highlights": [
-        "Ut pharetra sit amet aliquam id diam",
-        "Vitae congue eu consequat ac",
-        "Cursus sit amet dictum sit amet"
-      ]
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "Animal Refuge",
-      "position": "Supervisor",
-      "url": "https://example.com/",
-      "startDate": "2012-10-11",
-      "endDate": "2014-12-24",
-      "summary": "Nulla sit amet velit ac turpis interdum consectetur eget vitae ante. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam pharetra diam et tortor bibendum laoreet.",
-      "highlights": [
-        "Maecenas at dictum sem",
-        "Ut ac ex ac ipsum commodo",
-        "Pellentesque vitae sed dolor",
-        "Aliquam ut lectus ac lacus ultrices"
+        "Participated in Addy-winning marketing campaigns",
+        "Obtained a Google Analytics Certification",
+        "Built multiple websites for a national grocery store brand",
+        "Led development of a high-traffic site for a major restaurant brand (100+ franchises)",
+        "Custom-built server-rendered progressive web apps before the concept was popularized",
+        "Used team contribution workflows (Git Flow)",
+        "Learned Agile-like project management using JIRA, Kanban, standups, and sprint cycles.",
+        "Learned SEO best practices (Structured Data, JSON-LD, AMP, etc.)",
+        "Helped multiple clients update legacy sites for WCAG standards compliance"
       ]
     },
     {
-      "organization": "Red cross",
-      "position": "Math professor",
-      "url": "https://example.com/",
-      "startDate": "2011-01-16",
-      "endDate": "2012-10-10",
-      "summary": "Proin id justo pulvinar, imperdiet eros ac, iaculis nunc. Donec dignissim leo volutpat, cursus arcu vel, dapibus risus. Nam ut volutpat est. In fringilla commodo pretium. Vestibulum efficitur pellentesque ex. Nulla dictum, mauris sit amet mattis pharetra, purus ipsum commodo ex, a molestie metus augue sit amet justo."
+      "name": "Thrive Creative Labs",
+      "company": "Thrive Creative Labs",
+      "location": "Oviedo, FL",
+      "description": "Full-service Design Shop focused on recreation and restaurants",
+      "position": "Graphic Design & Web Development Intern",
+      "url": "https://thrivecreativelabs.com",
+      "website": "https://thrivecreativelabs.com",
+      "startDate": "2014-04",
+      "endDate": "2014-09",
+      "highlights": [
+        "First taste of creative agency workflow and culture",
+        "Attended client meetings on a bi-weekly basis",
+        "Designed indoor signage and promos for local restaurant chains",
+        "Designed the official logo for a local chapter of a national nonprofit organization",
+        "Contributed page updates for local healthcare organizations"
+      ]
     }
   ],
   "education": [
     {
-      "institution": "University of Stanford",
-      "url": "https://www.stanford.edu/",
-      "area": "Computer Science",
-      "studyType": "Master"
+      "institution": "Valencia College",
+      "area": "Graphic & Interactive Design, Print Specialization",
+      "studyType": "A.S.",
+      "startDate": "2011-08",
+      "endDate": "2014-03"
     },
     {
-      "institution": "University of Oklahoma",
-      "url": "https://www.ou.edu/",
-      "area": "Information Technology",
-      "studyType": "Bachelor"
+      "institution": "Valencia College",
+      "area": "Graphic & Interactive Design, Web Specialization",
+      "studyType": "A.S.",
+      "startDate": "2011-08",
+      "endDate": "2014-03"
     }
   ],
   "awards": [
     {
-      "title": "Website of the day",
-      "awarder": "Awwward",
-      "summary": "Received for my website [domain.com](domain.com)"
+      "title": "Orlando ADDYs",
+      "date": "2015-04",
+      "awarder": "AAF Orlando",
+      "summary": "* Gold, Out-of-Home Campaign\n* Silver, Collateral Material Poster/Campaign"
     },
     {
-      "title": "Java Champion",
-      "awarder": "Oracle",
-      "summary": "Obtained thanks to my contributions \n\n to the Java community."
-    }
-  ],
-  "certificates": [
-    {
-      "name": "AWS Certified Solutions\n\nArchitect - Professional",
-      "issuer": "Amazon Web Services",
-      "url": "https://www.your-badge.com"
+      "title": "Annual Juried Student Exhibition",
+      "date": "2014-04",
+      "awarder": "Valencia College",
+      "summary": "* ACME Award\n* Kevin M. Scarborough Award\n* Social Responsibility Design Award\n* Digital Media Award, Best Animation\n* Digital Media Award, Honorable Mention Animation\n* Excellence in Typography Award, Web/Interactive\n* Form & Function Award\n* Zumafu Foundation Award for Web Design"
     },
     {
-      "name": "Oracle Certified Professional\n\nJava SE 17 Developer",
-      "issuer": "Oracle",
-      "url": "https://www.your-badge.com"
-    },
-    {
-      "name": "CCNA Routing and Switching",
-      "issuer": "Cisco",
-      "url": "https://www.your-badge.com"
-    }
-  ],
-  "publications": [
-    {
-      "name": "Chasing the Higgs Boson",
-      "publisher": "The New York Times",
-      "releaseDate": "2013-03-04",
-      "url": "https://www.nytimes.com/",
-      "summary": "Integer luctus erat at sapien pharetra, nec elementum diam euismod. Maecenas condimentum eu nisi ut aliquet. Donec vitae ultricies risus. Donec commodo justo at odio cursus, nec mattis tellus dignissim."
-    },
-    {
-      "name": "Clean Code: A Handbook of Agile Software Craftsmanship",
-      "publisher": "Pearson",
-      "releaseDate": "2008-08-01",
-      "summary": "Morbi lobortis sodales nisi, et vulputate diam posuere vitae. Phasellus sollicitudin vehicula justo vel tincidunt. Donec faucibus magna ut sollicitudin tincidunt. Etiam sodales neque eu mollis egestas. Nam nisl nulla, iaculis sit amet condimentum quis, iaculis ut ex. Donec gravida efficitur ligula, ac auctor magna efficitur vel."
+      "title": "Annual Juried Student Exhibition",
+      "date": "2013-04",
+      "awarder": "Valencia College",
+      "summary": "* 'For the Fun of It' Award\n* Dean's Choice Award"
     }
   ],
   "skills": [
     {
-      "name": "Languages",
+      "name": "Frontend Development",
       "keywords": [
-        "Java",
-        "Python",
-        "Javascript",
-        "Rust",
-        "Golang"
+        "Vanilla JS / ECMAScript",
+        "TypeScript",
+        "Vue.js",
+        "React",
+        "Alpine.js",
+        "Nuxt.js + Next.js",
+        "Vue Composition API",
+        "React Hooks API",
+        "Vite / Snowpack / Rollup",
+        "Advanced Bootstrap configs",
+        "ITCSS & BEM (SCSS)",
+        "Atomic CSS (Tailwind)",
+        "SVG animation (Lottie)",
+        "2D Canvas (PixiJS)",
+        "WebGL (Three.js)",
+        "GLSL Shaders (limited)"
       ]
     },
     {
-      "name": "Frameworks",
+      "name": "Core Web Technologies",
       "keywords": [
-        "Spring",
-        "Django",
-        "Express"
+        "WCAG 2.x Compliance",
+        "WAI-ARIA Specifications",
+        "Structured Data, JSON-LD",
+        "Page Speed Optimization",
+        "Web Components API",
+        "WebExtensions APIs",
+        "WebAssembly (Rust)",
+        "GraphQL APIs"
       ]
     },
     {
-      "name": "Tools",
+      "name": "Legacy Technologies",
       "keywords": [
-        "VS Code",
-        "Intellij IDEA"
+        "JQuery + JQuery UI",
+        "Ember.js",
+        "Grunt / Gulp / Bower",
+        "Bootstrap 3.x / Foundation",
+        "Advanced Responsive Emails",
+        "Email Signatures",
+        "Pug + CoffeeScript",
+        "Indented Sass Syntax",
+        "Adobe JSX scripting"
       ]
     },
     {
-      "name": "Technologies",
+      "name": "Backend Development",
       "keywords": [
-        "Docker",
-        "AWS"
+        "Node.js",
+        "PHP",
+        "Express / Nest.js",
+        "MySQL / PostgreSQL",
+        "Prisma ORM",
+        "DataMapper ORMs",
+        "Symfony",
+        "WordPress",
+        "Gutenberg components",
+        "Sage (Laravel-like WP theme)",
+        "Advanced Custom Fields",
+        "Blade / Twig",
+        "Ruby on Rails"
       ]
     },
     {
-      "name": "Other",
+      "name": "Platforms & Services",
       "keywords": [
-        "Open source",
-        "XP"
+        "Google Analytics (certified)",
+        "Google Tag Manager",
+        "Google Data Studio",
+        "Shopify",
+        "WooCommerce",
+        "Salesforce (limited)",
+        "IDX Broker (MLS APIs)",
+        "Divi Builder",
+        "Vercel (Serverless hosting)",
+        "Pantheon (Managed Drupal)",
+        "JIRA / Asana"
       ]
-    }
-  ],
-  "languages": [
-    {
-      "language": "English",
-      "fluency": "Native"
     },
     {
-      "language": "Russian",
-      "fluency": "Professional"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Pixelart"
+      "name": "DevOps & Admin",
+      "level": "",
+      "keywords": [
+        "Continuous Integration",
+        "Git deployment strategies",
+        "GitHub Actions",
+        "Bitbucket Pipelines",
+        "DNS record automation",
+        "DigitalOcean VMs",
+        "RackSpace VPS+Webmail",
+        "Heroku",
+        "Google Workspace Management"
+      ]
     },
     {
-      "name": "Open Source"
-    },
-    {
-      "name": "Gardening"
-    },
-    {
-      "name": "Writing"
+      "name": "Design & UX",
+      "level": "",
+      "keywords": [
+        "Figma / Sketch / DX",
+        "Design systems",
+        "Adobe Photoshop",
+        "Adobe Lightroom",
+        "Adobe Illustrator",
+        "Adobe InDesign",
+        "Capture One",
+        "DaVinci Resolve",
+        "Print production prep",
+        "Spot color management"
+      ]
     }
   ],
   "references": [
     {
-      "name": "Robert C. Martin",
-      "reference": "Suspendisse a tristique massa. Curabitur sollicitudin volutpat urna, sed pretium justo tincidunt non."
+      "name": "Ryan Brenner",
+      "reference": "Technical Lead, The Beaux Arts",
+      "url": "https://www.linkedin.com/in/ryan-brenner-64b33038"
     },
     {
-      "name": "Martin Fowler",
-      "reference": "Integer luctus erat at sapien pharetra, nec elementum diam euismod. Maecenas condimentum eu nisi ut aliquet. Donec vitae ultricies risus. Donec commodo justo at odio cursus, nec mattis tellus dignissim."
+      "name": "Vic Cao",
+      "reference": "Lead Developer, Findsome & Winmore",
+      "url": "https://www.linkedin.com/in/thevcao"
     },
     {
-      "name": "Elon Musk",
-      "reference": "Sed pretium urna orci, at mollis ante fermentum at. Donec sagittis risus hendrerit venenatis consequat."
+      "name": "Rich Wahl",
+      "reference": "CTO, Findsome & Winmore",
+      "url": "https://www.linkedin.com/in/rcwahl"
+    },
+    {
+      "name": "Justin Workman",
+      "reference": "Lead Developer, Push",
+      "url": "https://www.linkedin.com/in/jworkman1"
+    },
+    {
+      "name": "Jay Rieckmann",
+      "reference": "Founder, Thrive Creative Labs",
+      "url": "https://www.linkedin.com/in/jayrieckmann"
     }
   ],
   "projects": [
     {
-      "name": "Deno",
-      "description": "*Deno* is a runtime for JavaScript and TypeScript that is based on the V8 JavaScript engine and the Rust programming language. It was created by **Ryan Dahl**, original creator of Node.js, and is focused on productivity. It was announced by Dahl in 2018 during his talk \"*10 Things I Regret About Node.js*\".",
+      "name": "Medchat",
+      "type": "freelance",
+      "description": "Marketing Website for MedTech SaaS",
+      "location": "Remote | Charlotte, NC",
       "highlights": [
-        "Vitae tempus quam pellentesque",
-        "Dui accumsan sit amet nulla",
-        "Ultrices vitae auctor eu augue",
-        "Scelerisque felis imperdiet",
-        "Pellentesque dignissim enim sit"
+        "Employed progressive page launch strategy to speed up market delivery",
+        "Vue.js / Nuxt.js app built for SEO-friendly static site generation",
+        "Deeply integrated analytics capabilities (GA + GTM)",
+        "Layout and pages built from Figma atomic components",
+        "App mockups exported as SVG to reduce bundle size",
+        "Animations powered by a combination of Popmotion, Lottie, pure CSS, and a custom runtime",
+        "Custom Lottie runtime component for tighter integration with Vue.js",
+        "Utility-first CSS approach with Tailwind",
+        "Microsoft IIS server configuration",
+        "Obtained HIPAA certification as an onboarding prerequisite"
       ],
-      "startDate": "2018-05-13",
-      "url": "https://deno.land/",
-      "roles": [
-        "creator"
-      ]
-    },
-    {
-      "name": "Node.js",
-      "description": "*Node.js* is an open-source, cross-platform, back-end JavaScript runtime environment that executes JavaScript code outside a web browser.",
-      "highlights": [
-        "Commodo elit at imperdiet dui",
-        "Id volutpat lacus laoreet non",
-        "Accumsan lacus vel facilisis"
+      "keywords": [
+        "vuejs",
+        "hipaa",
+        "medtech",
+        "gsap",
+        "framer motion",
+        "figma",
+        "lottie",
+        "swiper",
+        "pwa",
+        "static generators",
+        "Microsoft IIS"
       ],
-      "startDate": "2011-08-26",
-      "endDate": "2018-05-12",
-      "url": "https://nodejs.org/",
+      "startDate": "2020-10",
+      "url": "https://medchatapp.com",
+      "website": "https://medchatapp.com",
       "roles": [
-        "contributor",
-        "evangelist"
-      ]
+        "Freelance Developer"
+      ],
+      "entity": "Medchat LLC"
     }
   ],
   "meta": {
-    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/resume.json",
-    "version": "v1.0.0",
-    "lastModified": "2017-12-24T15:53:00"
+    "canonical": "https://github.com/rbndelrio/kb/tree/main/Personal/resume.yml",
+    "version": "0.0.0",
+    "lastModified": "2021-06"
   }
 }

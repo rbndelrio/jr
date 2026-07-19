@@ -1,0 +1,390 @@
+$schema: https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json
+
+basics:
+  name: Ruben Del Rio
+  label: Senior Web Developer
+  picture: https://i.imgur.com/afoPoNY.jpg
+  image: https://i.imgur.com/afoPoNY.jpg
+  email: me@rdelrio.com
+  phone: (407) 536-9874
+  url: https://rdelrio.com
+  website: https://rdelrio.com
+  summary: |-
+    Ruben is a full-stack developer with an eye for polished design and a heart for nuanced software. He'll consistently deliver pure, clean, maintainable code with a smile.
+    He's built boutique web experiences for dozens of clients and maintained the web infrastructure for dozens more.
+    While not working, he's cultivating passions for photography, data visualization, sim building games, and all things musical.
+  # > Psst, hey {name}! I've hand-notated this resume for your skimming pleasure. Enjoy!
+
+  #  In the never-ending pursuit of optimization, he never takes an `install`, `import`, or `bundle` for granted.
+  location:
+    address: 607 N Roxboro Street
+    postalCode: '27701'
+    city: Durham
+    countryCode: US
+    region: North Carolina
+  profiles:
+    - network: 'GitHub'
+      username: 'rbndelrio'
+      url: 'https://github.com/rbndelrio'
+    - network: 'LinkedIn'
+      username: 'rdelrio'
+      url: 'https://www.linkedin.com/in/rdelrio/'
+    # - network: 'Spotify'
+    #   username: 'rbndelrio'
+    #   url: 'spotify://user:rbndelrio
+
+work:
+  - name: Fractal Weave
+    company: Fractal Weave
+    location: 'Durham, NC'
+    description: 'The freelance outfit for yours truly'
+    position: Owner
+    url: https://fractalweave.com
+    website: https://fractalweave.com
+    startDate: 2021-10
+    # endDate:
+    summary: |-
+      Fractal Weave emerged from the grand culmination of my agency experience. It aims to preserve the best agency processes while deriving elegant solutions from other industries where the agency promise falls short.
+      This means software architectures that minimize vendor lock-in, a more nuanced approach to estimates & billing, and mechanisms that encourage creative ideas.
+    highlights:
+      - Developed marketing site for medical SaaS company (see Projects > Medchat)
+      - Co-developed frontend for a multi-state pet-sitting franchise
+      - Created the website for a property holdings company in the hospitality industry
+      - Established a dedicated container-oriented hosting environment for lightweight websites
+      - Currently building and open sourcing a toolchain for automating responsive email templates
+
+  - name: The Beaux Arts Digital
+    company: The Beaux Arts Digital
+    location: 'Remote | New York, NY'
+    description: 'Creative agency specializing in boutique web designs'
+    position: Freelance Web Developer
+    url: https://thebeauxartsdigital.com
+    website: https://thebeauxartsdigital.com
+    startDate: 2021-05
+    summary: |-
+      I've collaborated with The Beaux Arts since 2019 and became involved on a full-time basis in 2021.
+      Responsibilities have included website development, features & long-term support for existing sites, and advanced email template development.
+      Clients I've produced work for include interior design & architecture firms, furniture companies, a real estate broker, and a financial institution.
+    highlights:
+      # - Developed one-of-a-kind websites for design-oriented clients
+      - Built a WordPress site with a Laravel-like structure using Blade templates, Tailwind CSS, and Alpine.js
+      - Implemented [[Nuxt.js-based serverless frontend]] for a headless WordPress backend
+      - Maintained direct contact with clients for consultation and technical support
+      - Created an in-house email builder framework to streamline marketing campaigns
+      - Built custom API integrations for Constant Contact and MailChimp
+      - Created a custom iFrame communication library for pulling dynamic data from a closed platform in a ToS-compliant way
+      - Built and delivered complete static landing pages and event emails with same-day notice.
+
+  - name: Findsome & Winmore
+    company: Findsome & Winmore
+    location: 'Hybrid | Winter Park, FL'
+    description: 'Full-service creative agency serving Central Florida'
+    position: Lead Web Developer, System Administrator
+    url: https://findsomewinmore.com
+    website: https://findsomewinmore.com
+    startDate: 2017-11
+    endDate: 2021-05
+    summary: |-
+      At Findsome & Winmore, I managed and built the web presences of many clients, primarily WordPress-based sites on Linux VMs. After 2 years, I took over as the lead developer and became a critical consultation resource for multiple clients. My creative responsibilities included UI design and product photography.
+      The agency had a fluid work environment with great interplay between client services, project managers, leadership, and clients.
+    highlights:
+      - Admin of >120 websites across >30 Linux VMs and a Windows server
+      - Built comprehensive estimates and wrote proposals that resulted in new business
+      - Designed and developed branding and UX overhaul of the agency's website
+      - Worked on a real estate search engine running on Rails, Angular.js, Postgres, and Heroku
+      - Contributed to an industrial b2b e-commerce site with a Python/Django backend and Angular frontend
+      - Performed batch DNS record management of >150 domains
+        # through DNSimple and Digital Ocean APIs
+      - Managed the agency's internal Google Workspace and Microsoft 365 accounts
+      - Managed over 80 Google Analytics properties and implemented bot/spam filtering for many
+      - Wrote multi-page monthly Data Studio web usage reports with custom data views and recommendations
+      - Deployed marketing campaigns with Tag Manager and referral attribution scripts
+      - Built a variety of internal tools like automated asset generators for non-designers and an office-wide Sonos chatbot
+      - Developed specialty trade show kiosk touch interface, complete with a custom remote updating strategy
+      # - Managed Google Cloud Platform APIs
+      # - Most websites were WordPress or PHP-based
+      # - Managed a few Drupal sites but honestly please no
+
+  - name: Push. Inc
+    company: Push. Inc
+    location: 'Orlando, FL'
+    description: 'Nationally-recognized marketing agency'
+    position: Junior Web Developer
+    url: https://pushhere.com
+    website: https://pushhere.com
+    startDate: 2015-03
+    endDate: 2017-11
+    # summary: Joining Push was a pivotal moment in my career. On day one I found myself learning technologies and skills that I've taken with me
+    summary: |-
+      As my first true web development job, Push was a massive opportunity that shaped my relationship with agencies. My responsibilities expanded far beyond my original job title as a frontend developer as I gained experience with Linux hosting environments, basic DevOps concepts, photography, and video editing. The agency's culture was rich and fast-paced, filling every week with fun surprises and new adventures.
+    highlights:
+      - Participated in Addy-winning marketing campaigns
+      - Obtained a Google Analytics Certification
+      - Built multiple websites for a national grocery store brand
+      - Led development of a high-traffic site for a major restaurant brand (100+ franchises)
+      - Custom-built server-rendered progressive web apps before the concept was popularized
+      - Used team contribution workflows (Git Flow)
+      - Learned Agile-like project management using JIRA, Kanban, standups, and sprint cycles.
+      - Learned SEO best practices (Structured Data, JSON-LD, AMP, etc.)
+      - Helped multiple clients update legacy sites for WCAG standards compliance
+
+  - name: Thrive Creative Labs
+    company: Thrive Creative Labs
+    location: Oviedo, FL
+    description: 'Full-service Design Shop focused on recreation and restaurants'
+    position: Graphic Design & Web Development Intern
+    url: https://thrivecreativelabs.com
+    website: https://thrivecreativelabs.com
+    startDate: 2014-04
+    endDate: 2014-09
+    # summary: Made tons of things
+    highlights:
+      - First taste of creative agency workflow and culture
+      - Attended client meetings on a bi-weekly basis
+      - Designed indoor signage and promos for local restaurant chains
+      - Designed the official logo for a local chapter of a national nonprofit organization
+      - Contributed page updates for local healthcare organizations
+
+# volunteer: []
+
+education:
+  - institution: Valencia College
+    area: Graphic & Interactive Design, Print Specialization
+    studyType: A.S.
+    startDate: 2011-08
+    endDate: 2014-03
+  - institution: Valencia College
+    area: Graphic & Interactive Design, Web Specialization
+    studyType: A.S.
+    startDate: 2011-08
+    endDate: 2014-03
+awards:
+  # - title: Gold ADDY, Out-of-Home Campaign
+  - title: Orlando ADDYs
+    date: 2015-04
+    awarder: AAF Orlando
+    # / Ad2 Orlando
+    summary: |-
+      * Gold, Out-of-Home Campaign
+      * Silver, Collateral Material Poster/Campaign
+  # - title:
+  #   date: 2015-04
+  #   awarder: Ad2 Orlando (AAF)
+  #   summary: ''
+  # - title: Gold ADDY, Out-of-Home Campaign
+  #   date: 2015-04
+  #   awarder: Ad2 Orlando (AAF)
+  #   summary: ''
+  # - title: Silver ADDY, Collateral Material Poster/Campaign
+  #   date: 2015-04
+  #   awarder: Ad2 Orlando (AAF)
+  #   summary: ''
+
+  - title: Annual Juried Student Exhibition
+    date: 2014-04
+    awarder: Valencia College
+    summary: |-
+      * ACME Award
+      * Kevin M. Scarborough Award
+      * Social Responsibility Design Award
+      * Digital Media Award, Best Animation
+      * Digital Media Award, Honorable Mention Animation
+      * Excellence in Typography Award, Web/Interactive
+      * Form & Function Award
+      * Zumafu Foundation Award for Web Design
+
+  - title: Annual Juried Student Exhibition
+    date: 2013-04
+    awarder: Valencia College
+    summary: |-
+      * 'For the Fun of It' Award
+      * Dean's Choice Award
+
+  # - title: Dean's Choice Award – Graphics
+  #   date: 2013-04
+  #   awarder: Valencia College
+  #   summary: ''
+  # - title: For the Fun of It Award
+  #   date: 2013-04
+  #   awarder: Valencia College
+  #   summary: ''
+
+# publications: []
+
+skills:
+  - name: Frontend Development
+    keywords:
+      # Primary Self Skills
+      - Vanilla JS / ECMAScript
+      - TypeScript
+      - Vue.js
+      - React
+      - Alpine.js
+      # - Legacy JavaScript (jQuery/Ember)
+      # - Modern JavaScript (ESNext/ESM)
+      - Nuxt.js + Next.js
+      - Vue Composition API
+      - React Hooks API
+      - Vite / Snowpack / Rollup
+      - Advanced Bootstrap configs
+      - ITCSS & BEM (SCSS)
+      - Atomic CSS (Tailwind)
+      - SVG animation (Lottie)
+      - 2D Canvas (PixiJS)
+      - WebGL (Three.js)
+      - GLSL Shaders (limited)
+  - name: Core Web Technologies
+    keywords:
+      - WCAG 2.x Compliance
+      - WAI-ARIA Specifications
+      - Structured Data, JSON-LD
+      - Page Speed Optimization
+      - Web Components API
+      - WebExtensions APIs
+      - WebAssembly (Rust)
+      - GraphQL APIs
+  - name: Legacy Technologies
+    keywords:
+      - JQuery + JQuery UI
+      - Ember.js
+      - Grunt / Gulp / Bower
+      - Bootstrap 3.x / Foundation
+      - Advanced Responsive Emails
+      - Email Signatures
+      - Pug + CoffeeScript
+      - Indented Sass Syntax
+      - Adobe JSX scripting
+  - name: Backend Development
+    keywords:
+      - Node.js
+      - PHP
+      - Express / Nest.js
+      - MySQL / PostgreSQL
+      - Prisma ORM
+      - DataMapper ORMs
+      - Symfony
+      # - Laravel
+      - WordPress
+      # - WP Block Editor
+      - Gutenberg components
+      - Sage (Laravel-like WP theme)
+      - Advanced Custom Fields
+      - Blade / Twig
+      - Ruby on Rails
+  - name: Platforms & Services
+    keywords:
+      - Google Analytics (certified)
+      - Google Tag Manager
+      - Google Data Studio
+      - Shopify
+      - WooCommerce
+      - Salesforce (limited)
+      - IDX Broker (MLS APIs)
+      - Divi Builder
+      - Vercel (Serverless hosting)
+      - Pantheon (Managed Drupal)
+      - JIRA / Asana
+  - name: DevOps & Admin
+    level: ''
+    keywords:
+      - Continuous Integration
+      - Git deployment strategies
+      - GitHub Actions
+      - Bitbucket Pipelines
+      - DNS record automation
+      - DigitalOcean VMs
+      - RackSpace VPS+Webmail
+      - Heroku
+      - Google Workspace Management
+      # - Business & Product Photography
+  - name: Design & UX
+    level: ''
+    keywords:
+      - Figma / Sketch / DX
+      - Design systems
+      - Adobe Photoshop
+      - Adobe Lightroom
+      - Adobe Illustrator
+      - Adobe InDesign
+      - Capture One
+      - DaVinci Resolve
+      - Print production prep
+      - Spot color management
+
+# languages:
+#   - language: English
+#     fluency: Native
+
+# interests:
+#   - name: Photography
+#     keywords:
+#       - ''
+#   - name: Music Visualization
+#     keywords:
+#       - ''
+#   - name: Data Visualization
+#     keywords:
+#       - ''
+
+references:
+  - name: Ryan Brenner
+    reference: Technical Lead, The Beaux Arts
+    url: https://www.linkedin.com/in/ryan-brenner-64b33038
+
+  - name: Vic Cao
+    reference: Lead Developer, Findsome & Winmore
+    # , current Development Manager at Purple Rock Scissors'
+    url: https://www.linkedin.com/in/thevcao
+
+  - name: Rich Wahl
+    reference: CTO, Findsome & Winmore
+    # , current VP at Purple Rock Scissors
+    url: https://www.linkedin.com/in/rcwahl
+
+  - name: Justin Workman
+    reference: Lead Developer, Push
+    url: https://www.linkedin.com/in/jworkman1
+
+  - name: Jay Rieckmann
+    reference: Founder, Thrive Creative Labs
+    url: https://www.linkedin.com/in/jayrieckmann
+
+projects:
+  - name: Medchat
+    type: freelance
+    description: Marketing Website for MedTech SaaS
+    location: 'Remote | Charlotte, NC'
+    highlights:
+      - Employed progressive page launch strategy to speed up market delivery
+      - Vue.js / Nuxt.js app built for SEO-friendly static site generation
+      - Deeply integrated analytics capabilities (GA + GTM)
+      - Layout and pages built from Figma atomic components
+      - App mockups exported as SVG to reduce bundle size
+      - Animations powered by a combination of Popmotion, Lottie, pure CSS, and a custom runtime
+      - Custom Lottie runtime component for tighter integration with Vue.js
+      - Utility-first CSS approach with Tailwind
+      - Microsoft IIS server configuration
+      - Obtained HIPAA certification as an onboarding prerequisite
+    keywords:
+      - vuejs
+      - hipaa
+      - medtech
+      - gsap
+      - framer motion
+      - figma
+      - lottie
+      - swiper
+      - pwa
+      - static generators
+      - Microsoft IIS
+    startDate: 2020-10
+    url: https://medchatapp.com
+    website: https://medchatapp.com
+    roles:
+      - Freelance Developer
+    entity: 'Medchat LLC'
+
+meta:
+  canonical: 'https://github.com/rbndelrio/kb/tree/main/Personal/resume.yml'
+  version: '0.0.0'
+  lastModified: 2021-06
