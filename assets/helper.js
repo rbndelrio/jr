@@ -60,11 +60,11 @@ const calcDateRange = (start, end) => {
 
 const beautifyDate = (date) => moment(date, 'YYYY-MM-DD').format('MMM YYYY')
 
-const beautifyArray = (separator, array) => array.filter(x => x).join(separator)
+const beautifyArray = (separator, array) => (array || []).filter(x => x).join(separator)
 
 const arrayToPhrase = (array) => {
   let str = ''
-  const a = array.filter(x => x)
+  const a = (array || []).filter(x => x)
 
   if (a.length === 1) {
     str = a[0]
@@ -87,6 +87,12 @@ const beautifyLink = (string) => {
 
 const validArray = (array) => array !== undefined && array.length > 0
 
+const noBreakClass = (array, threshold = 1200) => {
+  const length = (array || []).reduce((sum, item) => sum + (item ? item.length : 0), 0)
+  console.log("alksdfjlaskjdfalsjdfjkasldfkjasldfkj", length < threshold, length, threshold)
+  return length < threshold ? 'no-break' : ''
+}
+
 module.exports = {
   emphasize,
   mdToHtml,
@@ -97,5 +103,6 @@ module.exports = {
   beautifyArray,
   arrayToPhrase,
   beautifyLink,
-  validArray
+  validArray,
+  noBreakClass
 }

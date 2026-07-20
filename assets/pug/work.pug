@@ -28,6 +28,6 @@ if helper.validArray(resume.work)
           if work.summary
             div(class='summary markdown margin-text-4')!=helper.mdToHtml(work.summary)
           if helper.validArray(work.highlights)
-            ul(class='highlights margin-text-4 no-break')
+            ul(class='highlights margin-text-4 ' + helper.noBreakClass(work.highlights))
               each highlight in work.highlights
                 li!=helper.emphasize(highlight)

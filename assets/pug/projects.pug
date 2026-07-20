@@ -24,6 +24,6 @@ if helper.validArray(resume.projects)
                   span(class='location')=project.location
           //- div(class='summary markdown margin-text-4')!=helper.mdToHtml(project.description)
           if helper.validArray(project.highlights)
-            ul(class='highlights margin-text-4 no-break')
+            ul(class='highlights margin-text-4 ' + helper.noBreakClass(project.highlights))
               each highlight in project.highlights
                 li!=helper.emphasize(highlight)
