@@ -299,6 +299,7 @@ work:
       - Built new work and performed routine maintenance for dozens of high-value clients
       - Participated in Addy-winning marketing campaigns
       - Built multiple successful websites for a national grocery store brand (Publix)
+      - Primary dev on multiple lifestyle brands' boutique Shopify themes
       # The launch day challenges are not worth including unless tailored for a company
       # with notable bandwidth constraints
       - Led development of the Sonny's BBQ website (~130 locations) — handled
@@ -465,7 +466,6 @@ projects:
       - Complex graphics hand-exported to optimized SVG to reduce bundle size
       - Custom Lottie runtime component for tighter Vue integration; animations
         via a mix of Popmotion, Lottie, pure CSS.
-      - Deep GA + GTM analytics integration
       - Figma atomic component design system workflow
       - Utility-first CSS approach with Tailwind
       - Microsoft IIS server configuration
@@ -490,6 +490,9 @@ projects:
   # Add when it has something demonstrable.
 
 references:
+  - name: Jason Goldstein
+    reference: Director of Engineering, Scientific American
+    url: https://www.linkedin.com/in/whatisjasongoldstein
   - name: Ryan Brenner
     reference: Technical Lead, The Beaux Arts
     url: https://www.linkedin.com/in/ryan-brenner-64b33038
