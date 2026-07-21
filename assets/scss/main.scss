@@ -15,7 +15,7 @@
     li {
       font-size: $font-size-xsmall;
       list-style: '• ';
-      margin-bottom: $space-1;
+      margin-bottom: $space-1 * 0.5;
       break-inside: avoid-column;
       // list-style: none;
 
@@ -45,6 +45,8 @@
   .right {
     text-align: right;
     display: table-cell;
+    position: absolute;
+    right: 0;
 
     .location,
     .date {

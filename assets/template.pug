@@ -11,7 +11,7 @@ html(lang="en")
   body
     div(class='content')
       include pug/basics
-      div(class='resume-content table padding-top-container-2')
+      div(class='resume-content table padding-top-container-1')
         div(class='main')
           include pug/work
           //- include pug/projects
@@ -19,7 +19,7 @@ html(lang="en")
           //- include pug/volunteer
         div(class='side')
           include pug/skills
-      div(class='resume-content table padding-container-2 page-break-before')
+      div(class='resume-content table padding-container-2' class=((resume.meta && resume.meta.layout && resume.meta.layout.compress) ? '' : 'page-break-before'))
         div(class='main')
           //- include pug/work
           include pug/projects
