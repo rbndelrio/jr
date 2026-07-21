@@ -89,7 +89,6 @@ const validArray = (array) => array !== undefined && array.length > 0
 
 const noBreakClass = (array, threshold = 1200) => {
   const length = (array || []).reduce((sum, item) => sum + (item ? item.length : 0), 0)
-  console.log("alksdfjlaskjdfalsjdfjkasldfkjasldfkj", length < threshold, length, threshold)
   return length < threshold ? 'no-break' : ''
 }
 

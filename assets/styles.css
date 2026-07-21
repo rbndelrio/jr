@@ -22,7 +22,7 @@ p {
 
 @media not print {
   body {
-    margin: 36px 0 48px 0;
+    margin: 32px 0 48px 0;
   }
 }
 html, body {
@@ -115,7 +115,7 @@ li:first-child {
 .table .main {
   display: table-cell;
   width: 75%;
-  padding-right: 28px;
+  padding-right: 20px;
 }
 .table .side {
   display: table-cell;
@@ -157,7 +157,7 @@ li:first-child {
   font-family: Fraunces, serif;
   font-variation-settings: "opsz" var(--opsz), "wght" var(--wght), "SOFT" var(--SOFT), "WONK" var(--WONK);
   font-weight: normal;
-  margin: 0 0 28px 0;
+  margin: 0 0 20px 0;
   color: #111827;
 }
 
@@ -184,11 +184,11 @@ em.highlight {
 }
 
 .margin-container-2:not(:first-child) {
-  margin-top: 28px;
+  margin-top: 20px;
 }
 
 .margin-container-3:not(:first-child) {
-  margin-top: 36px;
+  margin-top: 32px;
 }
 
 .margin-container-4:not(:first-child) {
@@ -200,11 +200,11 @@ em.highlight {
 }
 
 .padding-top-container-2 {
-  padding-top: 28px;
+  padding-top: 20px;
 }
 
 .padding-bottom-container-2 {
-  padding-bottom: 28px;
+  padding-bottom: 20px;
 }
 
 .margin-text-1 {
@@ -729,7 +729,7 @@ em.highlight {
   padding: 0 0 0 13px;
   margin-bottom: 0;
   columns: 2;
-  column-gap: 28px;
+  column-gap: 20px;
 }
 .main .highlights li {
   font-size: 13px;
@@ -793,11 +793,11 @@ em.highlight {
 .basics .main .label {
   --wght: 200;
   margin-top: 0.6rem;
-  font-size: 28px;
+  font-size: 20px;
   line-height: 1em;
   font-weight: 200;
   display: block;
-  margin-left: -1.12px;
+  margin-left: -0.8px;
 }
 .basics .main .markdown blockquote {
   font-size: 13px;
@@ -887,7 +887,7 @@ em.highlight {
 }
 .skills .container .article {
   min-width: 0.6822916667in;
-  padding-top: 28px;
+  padding-top: 20px;
 }
 .skills .container .article .name {
   --wght: 500;
@@ -904,6 +904,7 @@ em.highlight {
   list-style: none;
   margin-top: 0.25em;
   margin-bottom: 0.25em;
+  letter-spacing: -0.02em;
 }
 
 .languages ul {
