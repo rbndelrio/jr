@@ -58,9 +58,9 @@ work:
         composition from isolated domain concerns — adopted team-wide and
         extended independently by others; established through written RFCs
         and consensus reviews, not fiat.
-      - Delivered order-of-magnitude performance gains - cut 3s render time
-        down to 0.3s, mobile Lighthouse up 53 to 96, page weight down 68%, LCP down
-        52% and CLS down 97%; outscoring NYT, WaPo, The Atlantic (webperf.xyz).
+      - "Delivered order-of-magnitude perf gains: cache-miss responses down
+        from 5s to 0.2s, page weight down 68%, Lighthouse up 53 to 96, LCP down
+        52% and CLS down 97%; outscoring NYT, WaPo, HuffPost, The Atlantic (webperf.xyz)."
       - Wrote a novel ad-injection algorithm leading to a 39% RPM
         increase, 16% viewability gain, and 84% reduction in unfilled
         inventory.

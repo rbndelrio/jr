@@ -41,7 +41,7 @@
       "highlights": [
         "Primary architect of the frontend rebuild: Express + Vite + React SSR replacing a legacy ColdFusion/Mura CMS stack; wrote 58% of the frontend by line count (4,200+ commits across 650+ PRs).",
         "Designed a bundle/feature-oriented architecture separating route composition from isolated domain concerns — adopted team-wide and extended independently by others; established through written RFCs and consensus reviews, not fiat.",
-        "Delivered order-of-magnitude performance gains - cut 3s render time down to 0.3s, mobile Lighthouse up 53 to 96, page weight down 68%, LCP down 52% and CLS down 97%; outscoring NYT, WaPo, The Atlantic (webperf.xyz).",
+        "Delivered order-of-magnitude perf gains: cache-miss responses down from 5s to 0.2s, page weight down 68%, Lighthouse up 53 to 96, LCP down 52% and CLS down 97%; outscoring NYT, WaPo, HuffPost, The Atlantic (webperf.xyz).",
         "Wrote a novel ad-injection algorithm leading to a 39% RPM increase, 16% viewability gain, and 84% reduction in unfilled inventory.",
         "Rebuilt subscription checkout flows from scratch across 60+ SKUs after outgrowing other vendors' prebuilt flows: dynamic validation, live estimates, coupon eligibility, region-aware logic, Stripe and 3DS authorization. Built new revenue paths, gifts and one-click early renewal. Chargebee integration services >100k active subs and $275k MRR;",
         "Implemented stateless authentication twice for 1.5M registered users: vendor migration from Piano to Auth0, then an entitlement-bearing JWT model.",

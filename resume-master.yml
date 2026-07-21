@@ -92,8 +92,8 @@ work:
         articles > homepage > podcasts) until Mura was fully decommissioned.
       # --- Performance ---
       - Delivered order-of-magnitude performance gains over the legacy stack
-        (uncached first response was 3–7s in 2022) — cut 3s render time
-        down to 0.3s, mobile Lighthouse up 53 to 96, page weight down 68%,
+        (uncached first response was 3–7s in 2022) — cache-miss response time down
+        to 0.2s, mobile Lighthouse up 53 to 96, page weight down 68%,
         SpeedIndex -84%, LCP down 52%, CLS down 97%,
         page weight down 68%; current field stats — 0.8s FCP, 0ms TBT, 1.3s LCP,
         0.004 CLS, 100 SEO.
@@ -502,10 +502,6 @@ references:
   - name: Rich Wahl
     reference: CTO, Findsome & Winmore
     url: https://www.linkedin.com/in/rcwahl
-  # - name: Justin Workman
-  #   reference: Lead Developer, Push
-  #   url: https://www.linkedin.com/in/jworkman1
-  # ⚠️ Consider adding SciAm references post-transition: Jason Goldstein,
   # Dan Benjamin, Michael Gale.
 
 meta:
