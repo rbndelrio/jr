@@ -1,0 +1,511 @@
+# =====================================================================
+# MASTER RESUME — exhaustive reference version. Never sent as-is.
+# Source of truth: interview-record.md (2026-07 interview sessions)
+# ⚠️ = number pending collection. Comments carry context for tailoring.
+# =====================================================================
+$schema: https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json
+
+basics:
+  name: Ruben Del Rio
+  # This label/title only fits ~40 characters
+  # shorten depending on tailored specialization
+  label: Principal Software Engineer — TypeScript & Frontend Architecture
+  email: me@rdelrio.com
+  phone: (407) 536-9874
+  url: https://rdelrio.com
+  website: https://rdelrio.com
+  summary: |-
+    I'm a Full-Stack Engineer with an eye for design, and a heart for nuanced
+    software. My career is breadth-then-depth: six years shipping and operating web
+    platforms for dozens of concurrent agency clients, then three and a half years
+    architecting Scientific American's frontend rebuild. I keep architecture legible,
+    write documentation in plain English, and develop experiences that compound.
+    My UX and design roots shine through as I sweat user stories and typography
+    as much as I sweat N+1s and page weight.
+
+  # Original blurb for archival purposes:
+  # Ruben is a full-stack developer with an eye for polished design and a heart for
+  # nuanced software. He'll consistently deliver pure, clean, maintainable code
+  # with a smile. He's built boutique web experiences for dozens of clients and maintained
+  # the web infrastructure for dozens more. While not working, he's cultivating passions
+  # for photography, data visualization, sim building games, and all things musical.
+  # > Psst, hey {name}! I've hand-notated this resume for your skimming pleasure. Enjoy!
+
+  location:
+    address: 41 Kosciuszko Street
+    postalCode: "11205"
+    city: Brooklyn
+    region: New York
+  profiles:
+    - network: 'GitHub'
+      username: 'rbndelrio'
+      url: 'https://github.com/rbndelrio'
+    - network: 'LinkedIn'
+      username: 'rdelrio'
+      url: 'https://www.linkedin.com/in/rdelrio/'
+
+work:
+  # ===================================================================
+  # SCIENTIFIC AMERICAN — the depth chapter
+  # Internal codename for the rebuild: "Hopper" (Express Frontend +
+  # Django platform + Postgres), replacing "Mura" (ColdFusion/Lucee legacy)
+  # ===================================================================
+  - name: Scientific American
+    company: Scientific American (Springer Nature)
+    location: 'Hybrid | New York, NY'
+    description: "America's longest-running magazine; 3.5M monthly readers"
+    position: Principal JavaScript Engineer
+    url: https://www.scientificamerican.com
+    startDate: 2023-02
+    # endDate: TSA ends 2026-09-21 → monthly retainer; update when appropriate
+    summary: |-
+      Hired as Senior JavaScript Engineer in Feb 2023 as part of a rebuilt
+      digital team (ex-Atlantic leadership) charged with total platform
+      replacement; promoted to Principal (IC leverage role, no direct reports)
+      in Dec 2025. Primary architect of the new frontend, its commerce and auth
+      implementations, article rendering and ad injection pipelines, dynamic
+      homepage feed mixing algorithm, and the developer experience around it all.
+      Sole member of the post-sale transition cohort retained on a monthly
+      retainer for critical domain knowledge.
+    highlights:
+      # --- Ownership & architecture ---
+      # 2026-07: trunk/branches metaphor retired from canonical (read as
+      # solo-heroic / credit-hoarding to hiring managers). Keep the raw
+      # numbers; tell the collaboration story elsewhere.
+      - Primary architect of the frontend rebuild ("Hopper") — an Express +
+        Vite + React SSR application with CSS Modules replacing a failing
+        ColdFusion/Mura CMS stack; wrote 58% of the frontend by line count
+        (61k of 105k lines). 4,247 commits across 657 PRs for the platform
+        monorepo.
+      - Designed a bundle/feature-oriented architecture separating route-level
+        composition (`bundles/`) from isolated domains (`features/` —
+        checkout, auth, geo, podcasts…) — the frontend's defining pattern;
+        structurally prevents concern-bleed, keeps PRs/diffs/alerts legible,
+        and shapes how projects are scoped. Adopted team-wide and extended
+        independently by other engineers.
+      - Established architecture through written RFCs (monorepo structure,
+        npm workspace package isolation) and consensus calls on large PRs
+        (CSS reset, article block-renderer pattern) — buy-in over fiat.
+      - Owned intricate implementation details end to end - custom CSS reset,
+        Express render middleware, layer-optimized Dockerfile, local-dev logic.
+      - Led gradual route-by-route rollout (static issue archives > authors >
+        articles > homepage > podcasts) until Mura was fully decommissioned.
+      # --- Performance ---
+      - Delivered order-of-magnitude performance gains over the legacy stack
+        (uncached first response was 3–7s in 2022) — cut 3s render time
+        down to 0.3s, mobile Lighthouse up 53 to 96, page weight down 68%,
+        SpeedIndex -84%, LCP down 52%, CLS down 97%,
+        page weight down 68%; current field stats — 0.8s FCP, 0ms TBT, 1.3s LCP,
+        0.004 CLS, 100 SEO.
+      - Frontend outperforms Lighthouse scores of most major publishers
+        (NYT, WaPo, The Atlantic, Wired, Guardian) per webperf.xyz archives.
+      - Wrote a novel article ad-injection algorithm central to a 39% RPM
+        increase, 16% viewability gain, and 84% reduction in unfilled
+        inventory.
+      - Platform serves 3.5M monthly unique readers, ~1B CDN requests/month
+        at ~95% cache coverage (Fastly).
+      # --- Commerce & identity (Piano → Auth0/Chargebee arc) ---
+      - Rebuilt subscription commerce twice - first replacing Piano's UIs with
+        Chargebee-powered equivalents, then replacing Chargebee's footgun-laden
+        hosted checkout with a from-scratch Shopify-caliber flow covering 100+
+        SKUs — dynamic validation, account autofill, live API-driven estimates,
+        coupon eligibility logic, and region-based shipping constraints.
+        Supports a subscription base of 110k active subs / $275k MRR.
+      - Created the static JSON subscription-plan catalog used across services
+        as the source of truth for entitlements, offers, billing, email
+        marketing, and revenue recognition — doubling as a misconfiguration
+        detector for Chargebee itself.
+      - Built gift subscriptions (scheduling, region-constrained print
+        delivery, gift coupons, seamless claim-by-link flow) and one-click
+        Early Renewal (estimate > renew > graceful fallback to full checkout),
+        a previously nonexistent critical path; designed to extend to
+        one-click plan upgrades/downgrades.
+      - Re-architected authentication twice - migrated off Piano (whose scripts
+        Safari ITP blocked, locking users out) to an Auth0-based double-JWT
+        design — background refresh, no auth flashes, long-lived sessions —
+        later evolved into an improved "SciAm JWT" model carrying subscription and
+        entitlement claims. Built validation middlewares and multi-environment
+        auth handling. 1.5M registered users, 5k daily active.
+      # --- Platform integrations ---
+      - "Owned the editorial asset pipeline for the company's first true DAM
+        (Bynder): designed the source-agnostic asset JSON schema (sizes, focus
+        points, rights, credits, derivatives, versioning) used across
+        Contentful, Postgres, and the render layer; built a custom Contentful
+        asset-picker field — reverse-engineering Bynder's undocumented GraphQL
+        API and rolling a browser-side OAuth client proxied through the
+        frontend."
+      - Implemented client-side consent (OneTrust) for GPC/GDPR/CCPA/VPAA/IAB
+        TCFv2 on a site that previously had none — async-loaded without blocking
+        first render, consent state bridged across GTM and React Context, with
+        regional policy handling (US/EU/Asia).
+      - Introduced Sentry as the frontend's first-ever observability; filtered
+        ad/GTM/bot noise down to a handful of actionable alerts per month.
+      - Built the lazy-loaded, payload-isolated pattern for in-article
+        interactives; shipped the Monty Hall interactive for the Games double
+        issue in collaboration with editorial, graphics, and animation
+        contractors (Lottie, scroll-triggered transitions).
+      # --- Postgres / data layer (honest inventory — see skills note) ---
+      # 2026-07: canonical ships only the first clause ("Data layer - schema
+      # design from Contentful models into Django/Postgres and query perf optimization")
+      # until the SQL story is cashable; full inventory below is the reference for
+      # deliberately fleshing it back out.
+      - Designed content and asset schemas flowing from Contentful models into
+        generated Django/Postgres models (incl. JSONB asset storage); wrote
+        raw SQL against the legacy Mura database during migration; resolved a
+        production pagination bottleneck via indexing; routine
+        cardinality/N+1 reasoning on hot routes (JWT exchange).
+      # --- DX & tooling ---
+      - Resurrected local development - before 2023, engineers could not run
+        the stack locally and tested by deploying to staging. Built seamless
+        `npm run dev` (dependency watching + Vite dev server), one-command
+        .env swapping to mimic staging/prod, friendly CLI messaging, Docker
+        and GitHub Actions CI improvements.
+      - Authored Playwright e2e coverage matrix for monitoring critical path flows
+      # --- Teaching, docs, hiring (the leverage story) ---
+      - Mentored legacy-JS engineers into modern React/ESM development
+        through PR-review-as-education - approve-and-teach notes, links to
+        prior art in the codebase, editor technique tips; "request changes"
+        reserved for genuine learning moments. A 10-year imperative-JS veteran
+        ended up preferring reducers, destructuring, and composability
+        unprompted.
+      - Built a documentation culture that outlived my involvement - monorepo
+        `docs/` directory for cross-service flows (Mermaid diagrams, tables),
+        100+ line JSDoc on load-bearing functions, rationale comments, typed
+        third-party scripts, plain-English Confluence docs of external
+        integrations (e.g. Chargebee↔Auth0 bi-directional sync), and diagrams
+        legible to non-technical colleagues.
+      - Wrote the "first-time MacBook setup" onboarding doc used by every
+        subsequent hire and machine refresh — the last two onboardings ran
+        flawlessly without me. Authored fix-it docs and scripts for failure
+        modes only I could previously resolve (cross-arch package-lock deploy
+        failures) — used successfully multiple times while I was on vacation.
+      - Drove the team's only engineering hire - designed and ran interviews
+        for 4 candidates, evaluated work tests, made the final call; the hire
+        became the team's accessibility leader.
+      - Covered leadership during manager's multi-week absences - oversaw
+        three engineers' contributions, project planning, ticketing, and
+        customer-support escalation.
+      # --- Workload shape (context, not a bullet) ---
+      # Annual split ≈ 50% flagship project / 20% support / 15% planning &
+      # review / 15% self-directed (tech debt, upgrades, DX, editorial fixes)
+      # ⚠️ Pending numbers: checkout conversion, churn delta, support ticket
+      # volume, revenue through new checkout, iOS app usage.
+
+  # ===================================================================
+  # FREELANCE ERA (2021–2022)
+  # ===================================================================
+  - name: Fractal Weave
+    company: Fractal Weave
+    location: 'Brooklyn, NY'
+    description: 'Independent consultancy, personal freelance brand of yours truly'
+    position: Owner
+    url: https://fractalweave.com
+    startDate: 2021-10
+    # No endDate by design: FW is core personal brand, signals openness to
+    # contract work, and umbrellas freelance work beyond listed highlights
+    # (incl. Medchat). Distinct from The Beaux Arts — separate entities.
+    # No active freelance since mid-2022.
+    summary: |-
+      Independent practice distilling the best of my agency experience -
+      vendor-lock-in-averse architectures, nuanced estimating and billing,
+      leaving room for creative ideas and enduring solutions.
+    highlights:
+      - Developed marketing site for medical SaaS company (see Medchat below)
+      - Co-developed frontend for a multi-state pet-sitting franchise
+      - Created the website for a hospitality-industry property holdings company
+      - Established a dedicated container-oriented hosting environment for
+        lightweight websites
+      - Built a toolchain for automating responsive email template production
+
+  - name: The Beaux Arts Digital
+    company: The Beaux Arts Digital
+    location: 'Remote | New York, NY'
+    description: 'Creative agency specializing in boutique web design'
+    position: Freelance Web Developer
+    url: https://thebeauxartsdigital.com
+    startDate: 2021-05
+    endDate: 2022-06
+    summary: |-
+      Collaborator since 2019, full-time from 2021. Website builds, long-term
+      support, and advanced email development for interior design and
+      architecture firms, furniture companies, a real estate broker, and a
+      financial institution. Direct client contact for consultation and
+      technical support.
+    highlights:
+      - Built a WordPress site with Laravel-like structure using Blade
+        templates, Tailwind CSS, and Alpine.js
+      - Implemented a Nuxt.js serverless frontend for a headless WordPress backend
+      - Created an in-house email builder framework to streamline marketing campaigns
+      - Built custom API integrations for Constant Contact and MailChimp
+      - Created a custom iFrame communication library for pulling dynamic data
+        from a closed platform in a ToS-compliant way
+      - Delivered complete static landing pages and event emails on same-day notice
+
+  # ===================================================================
+  # AGENCY ERA — the breadth chapter
+  # ===================================================================
+  - name: Findsome & Winmore
+    company: Findsome & Winmore
+    location: 'Hybrid | Orlando & Winter Park, FL'
+    description: 'Full-service creative agency serving Central Florida'
+    position: Lead Web Developer, System Administrator
+    url: https://findsomewinmore.com
+    startDate: 2017-11
+    endDate: 2021-05
+    summary: |-
+      Lead developer and de facto DevOps for the agency's entire web
+      portfolio - 120+ client sites (primarily WordPress) on 30+ Linux VMs,
+      taking over as lead after ~2 years. At any given time:
+      ~5 active full builds or major expansions, ~20 retainer clients, and
+      the remainder on hosting/maintenance/emergency plans. Dev team of 1–3;
+      solely me for much of 2019. Consultation resource for multiple clients;
+      UI design and product photography on the creative side.
+    highlights:
+      - Administered 120+ websites across 30+ Linux VMs and a Windows server —
+        provisioning, updates, DNS, incident response
+      - Enforced consistent codebase patterns, local environment setup, and
+        deploy flow across the whole portfolio (e.g. refactored a client's
+        4,000-line CSS file into structured Sass)
+      - Performed batch DNS management of 150+ domains via DNSimple and
+        DigitalOcean APIs
+      - Managed 80+ Google Analytics properties with bot/spam filtering;
+        wrote multi-page monthly Data Studio reports with recommendations
+      - Worked on a real estate search engine (Rails, Angular.js, Postgres,
+        Heroku) and an industrial B2B e-commerce site (Django backend,
+        Angular frontend)
+      - Wrote estimates and proposals that directly won new business
+      - Designed and developed the branding and UX overhaul of the agency's
+        own website
+      - Built novel UIs and tooling - automated asset generators for non-designers,
+        an office-wide Sonos chatbot, and a trade-show kiosk touch interface
+        with a custom remote-update strategy
+      - Deployed marketing campaigns with Tag Manager and referral
+        attribution scripts; managed agency Google Workspace and
+        Microsoft 365 accounts
+
+  - name: Push. Inc
+    company: Push. Inc
+    location: 'Orlando, FL'
+    description: 'Nationally-recognized marketing agency'
+    position: Web Developer # hired junior; scope quickly outgrew the title
+    url: https://pushhere.com
+    startDate: 2015-03
+    endDate: 2017-11
+    summary: |-
+      First full web development role, with responsibilities expanding well
+      past frontend - Linux hosting, DevOps fundamentals, photography, video
+      editing. Agile workflows (JIRA, Kanban, sprints) and Git Flow.
+    highlights:
+      - Built new work and performed routine maintenance for dozens of high-value clients
+      - Participated in Addy-winning marketing campaigns
+      - Built multiple successful websites for a national grocery store brand (Publix)
+      # The launch day challenges are not worth including unless tailored for a company
+      # with notable bandwidth constraints
+      - Led development of the Sonny's BBQ website (~130 locations) — handled
+        ~200 concurrent users/min at launch; diagnosed and fixed a launch-day
+        outage under load with request microcaching
+      - Custom-built polymorphic server-rendered progressive web apps before the concept
+        was popularized
+      - Participated in Addy-winning marketing campaigns
+      - Brought multiple client legacy sites to WCAG/ADA compliance
+      - Implemented SEO best practices (Structured Data, JSON-LD, AMP);
+        obtained Google Analytics certification
+      - Obtained a Google Analytics Certification
+
+  - name: Thrive Creative Labs
+    company: Thrive Creative Labs
+    location: Oviedo, FL
+    description: 'Design shop focused on recreation and restaurants'
+    position: Graphic Design & Web Development Intern
+    url: https://thrivecreativelabs.com
+    startDate: 2014-04
+    endDate: 2014-09
+    # Note: Highlights can be abbreviated into a single `summary` string
+    highlights:
+      - First taste of creative agency workflow; bi-weekly client meetings
+      - Designed indoor signage and promos for local restaurant chains;
+        official logo for a national nonprofit's local chapter
+      - Contributed page updates for local healthcare organizations
+
+education:
+  - institution: Valencia College
+    area: Graphic & Interactive Design, Print Specialization
+    studyType: A.S.
+    startDate: 2011-08
+    endDate: 2014-03
+  - institution: Valencia College
+    area: Graphic & Interactive Design, Web Specialization
+    studyType: A.S.
+    startDate: 2011-08
+    endDate: 2014-03
+
+# ⚠️ VERBATIM SECTION — award titles, awarders, dates, and summary bullets
+# below are copied EXACTLY from resume-old.yml and MUST remain verbatim in every
+# tailored variant. Do not paraphrase, condense, reorder, or merge entries.
+awards:
+  - title: Orlando ADDYs
+    date: 2015-04
+    awarder: AAF Orlando
+    summary: |-
+      * Gold, Out-of-Home Campaign
+      * Silver, Collateral Material Poster/Campaign
+  - title: Annual Juried Student Exhibition
+    date: 2014-04
+    awarder: Valencia College
+    summary: |-
+      * ACME Award
+      * Kevin M. Scarborough Award
+      * Social Responsibility Design Award
+      * Digital Media Award, Best Animation
+      * Digital Media Award, Honorable Mention Animation
+      * Excellence in Typography Award, Web/Interactive
+      * Form & Function Award
+      * Zumafu Foundation Award for Web Design
+  - title: Annual Juried Student Exhibition
+    date: 2013-04
+    awarder: Valencia College
+    summary: |-
+      * 'For the Fun of It' Award
+      * Dean's Choice Award
+
+# NOTE:
+# Skills are on the right column/rail of the resume and only fit ~26-30 characters per line.
+# Prefer shortening or breaking to multiple keywords.
+# Only overflow to multiple lines when necessary to convey the skill.
+skills:
+  # Superset of resume-old skills, reorganized. Every keyword from resume-old is
+  # represented here (verbatim or folded into a richer descriptor); modern SciAm
+  # capabilities are layered on top. Only Snowpack (defunct) was intentionally
+  # dropped. Tailor down per role — this is the exhaustive reference.
+  - name: Core Stack
+    keywords:
+      - TypeScript (advanced; typed 3rd-party scripts, generated types, strict codebases)
+      - JavaScript / ESNext
+      - Node / Deno / Bun
+      - Python / Django
+      - PostgreSQL
+      - HTML/CSS (CSS Modules, ITCSS/BEM, Tailwind, design systems)
+      - PHP (contemporary OOP and WordPress)
+  - name: Frontend Architecture
+    keywords:
+      - React (SSR, hooks, context; custom Express render pipeline)
+      - Vue (Options & Composition API)
+      - Next.js / Nuxt.js / Roll-your-own framework
+      - Alpine.js / htmx
+      - Vite / Rollup / esbuild
+      - Express middleware design
+      - Performance engineering (Core Web Vitals, page speed, code splitting, script loading)
+      - Accessibility (WCAG 2.x, WAI-ARIA)
+      - Structured Data / JSON-LD / SEO
+      - Web Components API
+      - Animation (Lottie, scroll-driven, 2D Canvas/PixiJS, WebGL/Three.js, GLSL shaders — limited)
+  - name: Backend & Data
+    keywords:
+      - Node.js (Express / Nest.js)
+      - Python / Django
+      - SQL / PostgreSQL / MySQL (schema design, JSONB, query optimization, indexing)
+      - ORMs (Django ORM, Prisma, DataMapper)
+      - GraphQL APIs
+      - WebAssembly (Rust)
+      - WebExtensions APIs
+  - name: Platform & Integrations
+    keywords:
+      - Auth0 / JWT auth architecture
+      - Chargebee + Stripe + Vertex
+      - Contentful (custom fields/apps, content modeling)
+      - Fastly CDN / caching strategy
+      - GTM / consent (OneTrust, IAB TCF v2)
+      - Sentry observability
+      - Segment / ad tech (GAM, header bidding adjacent)
+      - Email rendering (MJML + Maizzle + cross-vendor templating dialects)
+      - Commerce (Shopify, WooCommerce)
+      - Analytics (Google Analytics — certified, Tag Manager, Looker/Data Studio)
+      - Salesforce (limited), IDX Broker (MLS APIs)
+  - name: DX, Testing & Ops
+    keywords:
+      - Monorepo / npm workspaces architecture
+      - CI/CD (GitHub Actions, Bitbucket Pipelines, Git deployment strategies)
+      - Docker (layer-optimized builds)
+      - Playwright / Vitest / node:test
+      - Linux server administration (dated but deep)
+      - DNS automation at portfolio scale
+      - Hosting (Vercel, Heroku, DigitalOcean, RackSpace, Pantheon)
+      - CDN Providers (Fastly VCL, CloudFlare)
+      - Google Workspace / Microsoft 365 administration
+      - JIRA / Asana
+  - name: Design & UX
+    keywords:
+      - Figma / Sketch
+      - Design systems
+      - Adobe Photoshop / Illustrator / InDesign
+      - Adobe Lightroom / Capture One
+      - DaVinci Resolve
+      - Print production prep (spot color management)
+      - Product & business photography
+  - name: Legacy (deep familiarity, dated)
+    keywords:
+      - jQuery (+ jQuery UI) / AngularJS / Ember
+      - Grunt / Gulp / Bower
+      - Bootstrap (3.x) / Foundation
+      - Pug / CoffeeScript / Indented Sass
+      - Adobe JSX scripting
+      - Ruby on Rails
+      - Symfony
+      - WordPress ecosystem (Sage, Advanced Custom Fields, Gutenberg, Blade / Twig, Divi Builder)
+      - Advanced responsive emails / email signatures
+      - Drupal (reluctantly)
+
+projects:
+  - name: Medchat
+    type: freelance
+    description: Marketing website for a HIPAA-certified MedTech AI SaaS
+    highlights:
+      - Vue/Nuxt app built for SEO-friendly static site generation, with a
+        progressive page-launch strategy to speed up market delivery
+      - Complex graphics hand-exported to optimized SVG to reduce bundle size
+      - Custom Lottie runtime component for tighter Vue integration; animations
+        via a mix of Popmotion, Lottie, pure CSS.
+      - Deep GA + GTM analytics integration
+      - Figma atomic component design system workflow
+      - Utility-first CSS approach with Tailwind
+      - Microsoft IIS server configuration
+      - Obtained HIPAA certification as an onboarding prerequisite
+    keywords:
+      - vuejs
+      - hipaa
+      - medtech
+      - gsap
+      - framer motion
+      - figma
+      - lottie
+      - swiper
+      - pwa
+      - static generators
+      - Microsoft IIS
+    startDate: 2020-10
+    endDate: 2022-03
+    url: https://medchatapp.com
+    entity: 'Medchat LLC'
+  # ⚠️ Pending: personal project (agentic coding workflows; pgvector/PostGIS).
+  # Add when it has something demonstrable.
+
+references:
+  - name: Ryan Brenner
+    reference: Technical Lead, The Beaux Arts
+    url: https://www.linkedin.com/in/ryan-brenner-64b33038
+  - name: Vic Cao
+    reference: Lead Developer, Findsome & Winmore
+    url: https://www.linkedin.com/in/thevcao
+  - name: Rich Wahl
+    reference: CTO, Findsome & Winmore
+    url: https://www.linkedin.com/in/rcwahl
+  # - name: Justin Workman
+  #   reference: Lead Developer, Push
+  #   url: https://www.linkedin.com/in/jworkman1
+  # ⚠️ Consider adding SciAm references post-transition: Jason Goldstein,
+  # Dan Benjamin, Michael Gale.
+
+meta:
+  canonical: 'https://github.com/rbndelrio/kb/tree/main/Personal/resume.yml'
+  version: '1.1.0-master'
+  lastModified: 2026-07
